@@ -71,6 +71,7 @@ export function AutoGreenExperience() {
 
   const handleSelectMode = (nextId: DetailingModeId) => {
     setActiveId(nextId);
+    window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
